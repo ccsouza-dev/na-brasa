@@ -1,5 +1,5 @@
 <?php
-include 'legacy/config.php';
+include __DIR__ . '/../../legacy/config.php';
 $conn = new mysqli(DB_HOST, DB_USER, DB_PASS, DB_NAME);
 
 $sql = "SELECT * FROM orders WHERE status = 'open'";
