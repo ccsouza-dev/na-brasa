@@ -16,7 +16,7 @@ $_REQUEST['action'] = 'get_tables_status';
 ob_start();
 
 try {
-    require __DIR__ . '/public/api.php';
+    require __DIR__ . '/../../public/api.php';
 } catch (Exception $e) {
     echo "EXCEPTION: " . $e->getMessage();
 }

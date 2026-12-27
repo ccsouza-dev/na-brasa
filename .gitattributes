@@ -9,3 +9,9 @@
 /.github export-ignore
 CHANGELOG.md export-ignore
 .styleci.yml export-ignore
+
+# Estatísticas de linguagem do GitHub (Linguist)
+*.rtf linguist-documentation
+/docs/** linguist-documentation
+/public/cardapio_na_brasa.rtf linguist-generated
+/public/build/** linguist-generated

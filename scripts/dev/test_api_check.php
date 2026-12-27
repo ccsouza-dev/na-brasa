@@ -1,5 +1,5 @@
 <?php
-require_once __DIR__ . '/public/api.php';
+require_once __DIR__ . '/../../public/api.php';
 
 // Simulate request
 $_GET['action'] = 'get_tables_status';

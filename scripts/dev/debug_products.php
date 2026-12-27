@@ -1,5 +1,5 @@
 <?php
-require __DIR__ . '/public/index.php'; // Bootstrap Laravel
+require __DIR__ . '/../../public/index.php'; // Bootstrap Laravel
 
 use App\Models\Product;
 
